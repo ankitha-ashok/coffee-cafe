@@ -1,0 +1,121 @@
+body{
+    background-image: url("shopp.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin:0;
+    padding:0;
+}
+
+.card{
+ background-color:white;
+ width:700px;
+ margin:auto;
+ padding:20px;
+ border-radius:10px;
+ box-shadow:2px 2px 10px gray;
+}
+
+h1{
+ color:brown;
+}
+
+p{
+ font-size:20px;
+}
+
+img{
+ width:200px;
+ border-radius:10px;
+ transition: 0.5s;
+}
+
+button{
+ background-color:brown;
+ color:white;
+ padding:10px;
+ border:none;
+ border-radius:10px;
+ font-size:18px;
+}
+
+button:hover{
+ background-color:black;
+}
+#coffeeMenu{
+    display:none;
+}
+a{
+color: blue;
+text-decoration: none;
+}
+
+a:hover{
+color: red;
+}
+
+.login-page{
+    background-color:white;
+    width:300px;
+    padding:20px;
+    margin:auto;
+    text-align:center;
+    border-radius:10px;
+}
+input{
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+}
+#loginPage{
+    display:none;
+}
+
+#welcomePage{
+    background-color:white;
+    width:300px;
+    padding:20px;
+    margin:auto;
+    text-align:center;
+    border-radius:10px;
+}
+
+
+
+@media(max-width:600px){
+
+.card{
+ width:90%;
+}
+
+}
+.menu-page{
+    background-color:white;
+   background-image: none;
+}
+
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    padding:20px;
+}
+
+.coffee-item{
+    background-color:white;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0px 0px 10px gray;
+}
+
+.coffee-item img{
+    width:180px;
+    height:150px;
+    object-fit:contain;
+    border-radius:10px;
+}
+.order-page{
+    background-image: none;
+background-color:black;
+color:white;
+}
